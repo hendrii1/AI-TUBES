@@ -3,7 +3,7 @@
 **Informasi Mata Kuliah & Kelompok:**
 - **Mata Kuliah:** Kecerdasan Artifisial dan Penerapannya (IS-05-01)
 - **Anggota Kelompok:**
-  - Muhammad Hendri Adi F. — `1204220127`
+  - Muhammad Hendri Adi Fardana — `1204220127`
   - Renata Sava Amelia — `1204220039`
   - Asawinka Haritsuddin — `1204220092`
 
